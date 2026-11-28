@@ -4,7 +4,7 @@
     "title": "ひよりさん",
     "cover": "assets/ひよりさん/ひよりさん_正面.jpg",
     "categories": [
-      "works",
+      "original",
       "prototype"
     ],
      "categoryLabel": "オリジナル",
@@ -44,7 +44,7 @@
     "title": "女子高生さんmini",
     "cover": "assets/女子高生さんmini/女子高生さんmini_正面.jpg",
     "categories": [
-      "works",
+      "original",
       "prototype"
     ],
      "categoryLabel": "オリジナル",
@@ -84,7 +84,7 @@
     "title": "ニャン作",
     "cover": "assets/ニャン作/ニャン作_正面.jpg",
     "categories": [
-      "works",
+      "fanart",
       "prototype"
     ],
      "categoryLabel": "版権",
