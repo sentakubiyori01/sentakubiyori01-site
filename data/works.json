@@ -42,21 +42,21 @@
     {
     "id": 11,
     "title": "女子高生さんmini",
-    "cover": "assets/ニャン作/ニャン作_正面.jpg",
+    "cover": "assets/女子高生さんmini/女子高生さんmini_正面.jpg",
     "categories": [
       "works",
       "prototype"
     ],
-     "categoryLabel": "版権",
-    "description": "DLsiteクリエイター学園のキャラクターニャン作です！始めて版権許諾をいただいたキャラクターです。",
+     "categoryLabel": "オリジナル",
+    "description": "前に制作した女子高生さんのミニサイズですね",
     "height": "7mm",
     "material": "水洗いレジン",
     "year": "2026",
     "images": [
-      "assets/ニャン作/ニャン作_モデリング.jpg",
-      "assets/ニャン作/ニャン作_分割.PNG",
-      "assets/ニャン作/ニャン作_正面.jpg",
-      "assets/ニャン作/ニャン作_後.jpg"
+      "assets/女子高生さんmini/女子高生さんmini_モデリング.png",
+      "assets/女子高生さんmini/女子高生さんmini_分割.PNG",
+      "assets/女子高生さんmini/女子高生さんmini_正面.jpg",
+      "assets/女子高生さんmini/女子高生さんmini_後.jpg"
     ],
     "imageLabels": [
       "モデリング",
@@ -66,11 +66,11 @@
     ],
     "timeline": [
       {
-        "date": "2026.08.05",
+        "date": "2026.11.14",
         "label": "モデリング"
       },
       {
-        "date": "2026.11.09",
+        "date": "2026.11.16",
         "label": "仮組み"
       },
       {
